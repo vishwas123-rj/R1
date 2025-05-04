@@ -1,0 +1,10 @@
+ git --version
+ git init
+  git status
+  git rm --cached .\test.py
+  git add .
+   git commit -m "v1"
+   git status
+   rm .\test.py
+   git restore
+   git restore test.py
